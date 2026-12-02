@@ -651,7 +651,7 @@
       font-weight: 600;
     }
 
-    /* 香氣探索專區（修正項目二：靜態生命靈數九宮格 + 主數獨立顯示於九宮格外） */
+    
     .explorer-section {
       background-color: var(--brand-forest);
       color: var(--bg-linen);
@@ -703,7 +703,7 @@
       padding: 20px;
     }
 
-    /* 主數獨立顯示徽章區（不併入九宮格次數統計） */
+    
     .main-number-summary {
       display: flex;
       flex-wrap: wrap;
@@ -898,6 +898,9 @@
   .review-notice-bar{ font-size:13px !important; letter-spacing:.02em; }
   .content-placeholder{ display:inline-block; padding:2px 8px; border-radius:9999px;
     background:rgba(213,184,149,.22); color:var(--brand-brass-light); font-size:12px; }
+  /* 七脈輪左圖右文（Q3=B） */
+  .explorer-visual{ display:flex; align-items:center; justify-content:center; }
+  .explorer-visual .media-frame{ width:100%; }
 </style>
 </head>
 <body>
@@ -949,9 +952,9 @@
     <div id="mobileDrawer" class="mobile-drawer" aria-label="行動版導覽選單">
       <a href="#gateway" onclick="toggleDrawer()">生活館三大入口</a>
       <a href="#products" onclick="toggleDrawer()">本月精選精油（三款主打）</a>
-      <a href="#explorer" onclick="toggleDrawer()">香氣探索（生命靈數 / 七脈輪 28 題）</a>
+      <a href="#explorer" onclick="toggleDrawer()">香氣探索（七脈輪 28 題）</a>
       <a href="#academy" onclick="toggleDrawer()">芳香學院與專利桌遊</a>
-      <a href="#founder" onclick="toggleDrawer()">關於花草植萃與紫金荷</a>
+      <a href="#founder" onclick="toggleDrawer()">關於花草植萃</a>
       <div style="padding-top: 16px;">
         <a href="#explorer" class="btn-primary" style="width: 100%;" onclick="toggleDrawer()">探索我的香氣</a>
       </div>
@@ -1045,7 +1048,7 @@
                 <span style="font-family: var(--font-latin); font-style: italic; color: var(--brand-brass-text); margin-right: 8px;">01</span>香氣探索
               </h3>
               <p class="item-copy">
-                透過生命靈數九宮格與七脈輪 28 題文化問卷，作為日常選香的生活風格參考，找到契合當下心境的氣味陪伴。
+                透過七脈輪 28 題文化問卷，作為日常選香的生活風格參考，找到契合當下心境的氣味陪伴。
               </p>
             </div>
             <div style="margin-top: 16px;">
@@ -1086,7 +1089,7 @@
                 <span style="font-family: var(--font-latin); font-style: italic; color: var(--brand-brass-text); margin-right: 8px;">03</span>精油選品
               </h3>
               <p class="item-copy">
-                匯集全館 61 項商品（含 19 支單方精油、3 支複方精油、五行、生命靈數與七脈輪系列），導向 ifher31 官方商城安心選購。
+                匯集全館 61 項商品（含 19 支單方精油、3 支複方精油與七脈輪系列），導向 ifher31 官方商城安心選購。
               </p>
             </div>
             <div style="margin-top: 16px;">
@@ -1212,113 +1215,39 @@
       </div>
     </section>
 
-    <!-- ======================================================================
-         5. 香氣探索專區（修正項目二：範例生日 1990-05-12 正確統計 1:2次, 2:1次, 5:1次, 9:2次，主數 9 獨立顯示於九宮格外）
-         ====================================================================== -->
+    <!-- 5. 香氣探索專區 -->
     <section id="explorer" class="explorer-section dark-surface" aria-labelledby="explorer-heading">
       <div class="container">
         <div style="max-width: 780px; margin-bottom: 40px;">
           <p class="eyebrow" style="color: var(--brand-brass-light);">CULTURAL AROMATIC EXPLORATION · 文化與生活風格探索</p>
           <h2 id="explorer-heading" class="section-title" style="color: #fff;">
-            從生命靈數與七脈輪文化視角，展開與自己的日常對話
+            從七脈輪文化視角，展開與自己的日常對話
           </h2>
           <p style="font-size: 17px; line-height: 1.8; color: rgba(246, 243, 237, 0.9); margin: 12px 0 0 0;">
-            本區之生命靈數與七脈輪工具定位為「文化與生活風格探索參考」，與 AI 芳療學術研究保持清楚區隔，不宣稱任何醫療或心理診斷效果。完整運算與 28 題測驗功能由正式運算模組提供。
+            本區之七脈輪工具定位為「文化與生活風格探索參考」，與 AI 芳療學術研究保持清楚區隔，不宣稱任何醫療或心理診斷效果。完整 28 題測驗功能由正式運算模組提供。
           </p>
         </div>
 
         <div class="explorer-grid">
-          <!-- 左欄：生命靈數文化探索 -->
-          <div class="explorer-card-dark">
-            <div style="display: flex; flex-direction: column; gap: 18px;">
-              <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; align-items: center;">
-                <span style="font-size: 12px; font-family: monospace; color: var(--brand-brass-light);">NUMEROLOGY · 主數 1–9、階段數 11/22/33 與 12 連線</span>
-                <span style="font-size: 11px; background: rgba(255,255,255,0.12); padding: 3px 10px; border-radius: 9999px;">由正式計算模組執行</span>
-              </div>
-
-              <h3 style="font-family: var(--font-serif); font-size: 24px; margin: 0; color: #fff;">生命靈數九宮格與 12 連線文化選香</h3>
-
-              <!-- 獨立 2:1 概念插畫 -->
-              <div class="media-frame aspect-2-1" style="border-color: rgba(213, 184, 149, 0.45);">
-                <img src="assets/exploration/lifepath-illustration.webp"
-                     alt="生命靈數文化探索 2:1 概念插畫"
-                     onerror="handleOfflineImage(this, 'assets/exploration/lifepath-illustration.webp', '生命靈數 2:1 概念插畫（1200×600）')" />
-                <div class="offline-img-fallback"></div>
-              </div>
-
-              <!-- 修正項目二：正確靜態九宮格示意（範例生日 1990-05-12 -> 生日數字 1出現2次、2出現1次、5出現1次、9出現2次；主數 9 獨立顯示於九宮格外） -->
-              <div class="static-matrix-box">
-                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; margin-bottom: 12px;">
-                  <span style="font-size: 12px; font-family: monospace; color: var(--brand-brass-light);">九宮格畫面示意（範例生日：1990-05-12）</span>
-                  <span style="font-size: 11px; color: rgba(246,243,237,0.75);">0 不入格 · 僅統計生日出現次數</span>
-                </div>
-
-                <!-- 主數獨立顯示於九宮格外，不以主數額外增加九宮格次數 -->
-                <div class="main-number-summary">
-                  <span class="main-number-pill">主數：9（智慧數）</span>
-                  <span style="font-size: 13px; color: var(--brand-brass-light); font-weight: 600;">成立連線：159（工作事業線）</span>
-                </div>
-
-                <div class="nine-grid-static" role="img"
-                     aria-label="生命靈數九宮格示意圖（範例生日 1990-05-12）：九宮格內統計生日數字出現次數為數字 1 出現 2 次、數字 2 出現 1 次、數字 5 出現 1 次、生日數字 9 出現 2 次，其餘數字未出現；主數 9 獨立顯示於九宮格外，不額外增加九宮格內數字 9 的次數，成立 159 連線。">
-                  <div class="grid-cell is-hit"><span>1</span><small>2次</small></div>
-                  <div class="grid-cell is-hit"><span>2</span><small>1次</small></div>
-                  <div class="grid-cell"><span>3</span><small>—</small></div>
-                  <div class="grid-cell"><span>4</span><small>—</small></div>
-                  <div class="grid-cell is-hit"><span>5</span><small>1次</small></div>
-                  <div class="grid-cell"><span>6</span><small>—</small></div>
-                  <div class="grid-cell"><span>7</span><small>—</small></div>
-                  <div class="grid-cell"><span>8</span><small>—</small></div>
-                  <div class="grid-cell is-hit"><span>9</span><small>2次</small></div>
-                </div>
-                <p style="font-size: 12px; color: rgba(246,243,237,0.82); text-align: center; margin: 6px 0 0 0;">
-                  ※ 以上為靜態版面示意（1：2次、2：1次、5：1次、9：2次，主數 9 獨立標示於上方）；實際生日計算、特殊主數（11/22/33）及 12 連線判定請開啟下方正式模組。
-                </p>
-              </div>
-            </div>
-
-            <!-- 84774 9號智慧數小尺寸商品展示 -->
-            <div style="padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.16); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;">
-              <div style="display: flex; align-items: center; gap: 12px;">
-                <div style="width: 64px; height: 64px; border-radius: 10px; background: #fff; padding: 4px; flex-shrink: 0; overflow: hidden;">
-                  <img src="assets/products/lifepath-9.png"
-                       alt="生命靈數9號-智慧數 能量複方精油 10ml小尺寸原圖"
-                       style="width: 100%; height: 100%; object-fit: contain;"
-                       onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'font-size:10px;color:#232924;display:flex;align-items:center;justify-content:center;height:100%;text-align:center;\'>ID 84774<br/>400px</span>';" />
-                </div>
-                <div>
-                  <span style="font-size: 11px; font-family: monospace; color: var(--brand-brass-light);">ID 84774 · 小尺寸展示（原始 400×400，不放大）</span>
-                  <p style="font-family: var(--font-serif); font-weight: 700; font-size: 15px; margin: 2px 0; color: #fff;">生命靈數 9 號－智慧數 能量複方精油 10ml</p>
-                  <a href="https://www.ifher31.com/zh_tw/FrontendPrivateEcProduct/ProductDetail/id/84774/corporation/tc53933" target="_blank" rel="noopener noreferrer" style="font-size: 12px; color: var(--brand-brass-light);">
-                    前往 ifher31 查看（價格依官方商城）↗
-                  </a>
-                </div>
-              </div>
-
-              <a href="https://hheng1161-ctrl.github.io/flower4skin-preview/numerology.html" target="_blank" rel="noopener noreferrer"
-                 class="btn-primary" style="background-color: var(--brand-brass); color: #161A17; font-weight: 700;">
-                開啟完整生命靈數計算 ↗
-              </a>
+          <!-- 左欄：文化意象主視覺（沿用包內既有素材） -->
+          <div class="explorer-visual">
+            <div class="media-frame aspect-4-3" style="margin: 0; border-color: rgba(213, 184, 149, 0.45);">
+              <img src="assets/exploration/chakra-illustration.webp"
+                   alt="七脈輪與植物部位文化意象插畫"
+                   loading="lazy"
+                   onerror="handleOfflineImage(this, 'assets/exploration/chakra-illustration.webp', '七脈輪文化插畫（4:3）')" />
+              <div class="offline-img-fallback"></div>
             </div>
           </div>
 
-          <!-- 右欄：完整七脈輪 28 題測驗入口 -->
+          <!-- 右欄：七脈輪 28 題入口 -->
           <div class="explorer-card-light">
             <div style="display: flex; flex-direction: column; gap: 16px;">
               <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px;">
                 <span class="eyebrow" style="margin: 0;">SEVEN CHAKRAS · 完整 28 題測驗</span>
                 <span style="font-size: 11px; font-family: monospace; background: var(--bg-sage); color: var(--brand-forest); padding: 3px 8px; border-radius: 4px; font-weight: 700;">28 QUESTIONS</span>
               </div>
-
               <h3 style="font-family: var(--font-serif); font-size: 26px; margin: 0; color: var(--brand-forest);">七脈輪氣味文化探索測驗</h3>
-
-              <div class="media-frame aspect-4-3">
-                <img src="assets/exploration/chakra-illustration.webp"
-                     alt="七脈輪與植物部位文化意象插畫"
-                     onerror="handleOfflineImage(this, 'assets/exploration/chakra-illustration.webp', '七脈輪文化插畫（4:3）')" />
-                <div class="offline-img-fallback"></div>
-              </div>
-
               <p style="font-size: 16px; color: var(--text-secondary); line-height: 1.75; margin: 0;">
                 完整保留第一期已建置之<strong>七脈輪 28 題文化情境問卷與七軸雷達圖分析</strong>（海底輪至頂輪），從植物根、木、葉、花、果的氣味層次認識當下生活節奏。
               </p>
@@ -1386,7 +1315,7 @@
               </div>
               <div class="list-row" style="display: block;">
                 <span style="font-size: 12px; font-weight: 700; color: var(--brand-forest);">02 · 文化生活美學（待公司核准）</span>
-                <h4 style="font-family: var(--font-serif); font-size: 18px; margin: 4px 0 6px;">用生命靈數與七脈輪認識日常節奏</h4>
+                <h4 style="font-family: var(--font-serif); font-size: 18px; margin: 4px 0 6px;">用七脈輪認識日常節奏</h4>
                 <p style="font-size: 14px; color: var(--text-secondary); margin: 0;">透過文化氣味分類，練習覺察當下狀態，挑選契合的植物香氣。</p>
               </div>
               <div class="list-row" style="display: block;">
@@ -1435,33 +1364,15 @@
       </div>
     </section>
 
-    <!-- ======================================================================
-         7. 品牌理念設計文案與營運實體（修正項目五：移除未經確認之創辦人直接引述形式，改為「品牌理念設計文案」）
-         ====================================================================== -->
+    <!-- 7. 品牌理念與營運資訊 -->
     <section id="founder" class="section-sage" aria-labelledby="founder-heading">
-      <div class="container founder-grid">
-        <div>
-          <figure style="margin: 0;">
-            <div class="missing-portrait-box">
-              <span class="content-placeholder">品牌形象照待公司提供</span>
-              <p style="font-family: var(--font-serif); font-weight: 700; font-size: 20px; margin: 24px 0 8px;">
-                創辦人「紫金荷」 <span class="pending-badge">身分與介紹待核准</span>
-              </p>
-              <p style="font-size: 12px; font-weight: 700; color: var(--brand-brass-text); margin: 0 0 8px;">正式肖像尚未取得（占位狀態）</p>
-              <p style="font-size: 12px; color: var(--text-secondary); line-height: 1.6; margin: 0;">
-                品牌形象照待公司提供正式肖像授權後置入，不以 AI 虛構人像替代。
-              </p>
-            </div>
-            <figcaption style="margin-top: 10px; text-align: center; font-size: 12px; color: var(--text-secondary);">
-              品牌創辦人 · 紫金荷（專利芳療桌遊 M631508 研發人 · 待公司核准）
-            </figcaption>
-          </figure>
-        </div>
+      <div class="container" style="max-width: 900px;">
+        
 
         <div>
           <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 12px;">
-            <p class="eyebrow" style="margin: 0;">BRAND PHILOSOPHY · 品牌理念設計文案</p>
-            <span class="pending-badge">品牌理念設計文案 · 未經本人確認，非直接引言</span>
+            <p class="eyebrow" style="margin: 0;">BRAND PHILOSOPHY · 品牌理念</p>
+            
           </div>
 
           <h2 id="founder-heading" style="font-family: var(--font-serif); font-weight: 700; font-size: 32px; line-height: 1.35; margin: 0 0 20px 0;">
@@ -1469,8 +1380,8 @@
           </h2>
 
           <p style="font-size: 17px; color: var(--text-secondary); line-height: 1.8; margin: 0 0 28px 0;">
-            結合芳療教學經驗、精油配方整理與中華民國專利芳療桌遊（專利證號 M631508）研發基礎，《花草植萃 FLOWER 4SKIN》秉持用語節制、不宣稱療效的原則，致力於將每一滴植物的產地、萃取部位與學名清楚呈現給使用者。
-            <span class="pending-badge">創辦人身分與品牌介紹待公司核准</span>
+            結合芳療教學經驗、精油配方整理與既有專利芳療桌遊（中華民國新型專利證號 M631508）之技術基礎，《花草植萃 FLOWER 4SKIN》秉持用語節制、不宣稱療效的原則，致力於將每一滴植物的產地、萃取部位與學名清楚呈現給使用者。
+            
           </p>
 
           <div class="split-2" style="padding-top: 24px; border-top: 1px solid var(--border-hairline); gap: 24px;">
@@ -1525,7 +1436,7 @@
           <p style="font-family: var(--font-serif); font-weight: 700; color: #fff; margin: 0 0 12px 0;">生活館導覽</p>
           <a href="#gateway" class="footer-nav-link">生活館三大入口</a>
           <a href="#products" class="footer-nav-link">本月精選精油（三款主打）</a>
-          <a href="#explorer" class="footer-nav-link">香氣探索（生命靈數 / 七脈輪 28 題）</a>
+          <a href="#explorer" class="footer-nav-link">香氣探索（七脈輪 28 題）</a>
           <a href="#academy" class="footer-nav-link">芳香學院與專利桌遊</a>
           <a href="#founder" class="footer-nav-link">關於我們與品牌理念</a>
         </div>
@@ -1540,7 +1451,7 @@
 
       <div class="disclaimer-box">
         <strong style="color: var(--brand-brass-light);">重要聲明（法務待核准）：</strong>
-        本網站內容（包含精油介紹、生命靈數九宮格與七脈輪氣味對應）僅為文化與生活風格參考，不構成任何醫療建議、診斷或治療依據；身體不適請諮詢專業醫師。
+        本網站內容（包含精油介紹與七脈輪氣味對應）僅為文化與生活風格參考，不構成任何醫療建議、診斷或治療依據；身體不適請諮詢專業醫師。
       </div>
 
       <div style="margin-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; font-size: 12px; color: rgba(246, 243, 237, 0.68);">
@@ -1705,7 +1616,7 @@
           </h3>
           <p style="font-size: 14px; color: #59635B; line-height: 1.8;">
             ${isPrivacy
-              ? 'FLOWER 4SKIN 花草植萃 重視您的個人隱私。生命靈數與七脈輪文化探索工具完全於您的瀏覽器本機端進行運算，不會將您的出生日期上傳或儲存至任何伺服器。正式法務條文以上線前公司核定版為準。'
+              ? 'FLOWER 4SKIN 花草植萃 重視您的個人隱私。七脈輪文化探索工具完全於您的瀏覽器本機端進行運算，不會將您的出生日期上傳或儲存至任何伺服器。正式法務條文以上線前公司核定版為準。'
               : '本網站提供之精油產品資訊、文化選香工具與教育文章僅供生活風格參考，不構成醫療行為或建議。商品訂購與售後服務依 ifher31 官方商城公告為準。正式法務條文以上線前公司核定版為準。'}
           </p>
           <div style="margin-top: 20px; text-align: right;">
